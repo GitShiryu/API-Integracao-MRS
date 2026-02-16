@@ -6,7 +6,7 @@
 
 > **Middleware desenvolvido para orquestrar a comunicação entre o sistema de Visão Computacional e o Dashboard Gerencial, simulando integração com ERP (SAP).**
 
-![Documentação Automática](docs_preview.jpg)
+![Documentação Automática](docs_preview.jpeg)
 
 ## 🎯 Objetivo do Projeto
 Em grandes operações logísticas, sistemas isolados não geram valor. Este projeto atua como o **cérebro central** que:
