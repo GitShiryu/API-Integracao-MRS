@@ -1,37 +1,57 @@
-# 🔌 MRS Logística - API de Integração Operacional
+# API Integration MRS 🚂🔗
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0.109-009688?style=for-the-badge&logo=fastapi)
-![Python](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python)
-![Swagger](https://img.shields.io/badge/Swagger-Docs-85EA2D?style=for-the-badge&logo=swagger)
+![API Integration](https://img.shields.io/badge/API-Integration-blue?style=for-the-badge&logo=api)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JSON](https://img.shields.io/badge/json-5E5E5E?style=for-the-badge&logo=json&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![MIT License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
 
-> **Middleware desenvolvido para orquestrar a comunicação entre o sistema de Visão Computacional e o Dashboard Gerencial, simulando integração com ERP (SAP).**
+---
 
-![Documentação Automática](docs_preview.jpeg)
+## 🚀 Project Overview
 
-## 🎯 Objetivo do Projeto
-Em grandes operações logísticas, sistemas isolados não geram valor. Este projeto atua como o **cérebro central** que:
-1.  **Recebe** alertas de segurança em tempo real via REST API (vindos das câmeras com IA).
-2.  **Processa** regras de negócio (ex: incidente CRÍTICO abre chamado automático).
-3.  **Simula** a integração com o legado (SAP) para abertura de ordens de manutenção.
-4.  **Serve** dados consolidados para o Dashboard de gestão.
+The **API-Integracao-MRS** project focuses on building a robust bridge between systems, specifically designed for data synchronization and logistics workflow automation. As an **Analysis and Systems Development** student, I developed this integration to handle complex data payloads, ensuring high availability and data integrity between endpoints.
 
-## 🚀 Arquitetura da Solução
-* **Framework:** FastAPI (Alta performance e assíncrono).
-* **Documentação:** Swagger UI / OpenAPI (Gerada automaticamente).
-* **Endpoints:**
-    * `POST /v1/registrar_incidente`: Recebe JSON da câmera.
-    * `GET /v1/status_patio`: Fornece métricas para o Dashboard.
+## 🛠️ Technical Implementation
 
-## 💻 Como Rodar Localmente
-Execute os comandos no terminal:
+* **Endpoint Orchestration:** Managed RESTful API calls to synchronize logistics data in real-time.
+* **Data Transformation:** Developed logic to parse, validate, and transform JSON/XML payloads to match target system requirements.
+* **Automation:** Streamlined manual data entry processes into automated background tasks.
+* **Error Handling:** Implemented comprehensive logging and retry logic to handle network instability or API downtime.
 
-```bash
-# 1. Instalar dependências
-pip install fastapi uvicorn
+---
 
-# 2. Iniciar o servidor
-uvicorn main:app --reload
+## 🛡️ Security Considerations (Cybersecurity Focus)
 
-Após iniciar, acesse a documentação interativa em: http://localhost:8000/docs
+Aligned with my studies in **Cybersecurity**, this integration implements:
+* **Secure Authentication:** Handling of API keys and Bearer tokens via environment variables.
+* **Payload Validation:** Strict input sanitization to prevent injection attacks during data processing.
+* **Encrypted Communication:** Ensuring all data transfers occur over HTTPS/TLS protocols.
 
-Desenvolvido por Rômulo | Foco em Integração de Sistemas e Backend Moderno.
+---
+
+## 🔧 Installation & Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/GitShiryu/API-Integracao-MRS.git](https://github.com/GitShiryu/API-Integracao-MRS.git)
+   ```
+2. **Environment Variables:**
+   Create a `.env` file and add your API credentials:
+   ```env
+   MRS_API_KEY=your_key_here
+   ENDPOINT_URL=[https://api.mrs.com.br/v1](https://api.mrs.com.br/v1)
+   ```
+3. **Run the Integration:**
+   ```bash
+   python main.py
+   ```
+
+---
+
+## 🎓 About the Author
+
+Developed by **Rômulo** as part of his journey in **Systems Development** and **Cybersecurity**. This project demonstrates the ability to solve real-world industrial logistics problems through software engineering.
+
+---
+**Status:** ✅ Completed / Production-Ready logic.
